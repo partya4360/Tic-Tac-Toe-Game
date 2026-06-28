@@ -1,0 +1,93 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    height: 100vh;
+    width: 100vw;
+    background-image: linear-gradient(to right, #868f96 0%, #596164 100%);
+   display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container{
+    height: 27rem;
+    width: 30rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+.game{
+    height: 25rem;
+    width: 25rem;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    
+}
+button{
+    width: 7rem;
+    height: 7rem;
+   background-color: azure;
+    margin: 0.5rem;
+    border-radius: 1.5rem;
+    font-size: 3rem;
+    border: none;
+    box-shadow: 0 0 40px 10px rgba(59, 130, 246, 0.7);
+}
+h2{
+    text-align: center;
+    color: yellow;
+    font-weight: bold;
+    font-size: 4rem;
+   
+}
+#reset-btn{
+    width: 4.9rem;
+    height: 2.9rem;
+    font-weight: bold;
+    font-size: 1rem;
+    border-radius: 0.5rem;
+    padding: 0.3rem;
+   background-image: linear-gradient(to right, #DA22FF 0%, #9733EE 51%, #DA22FF 100%);
+    color: aliceblue;
+    font-weight: 400;
+    box-shadow: none;
+    margin-top: 1.5rem;
+}
+#new-btn{
+    width: 6.9rem;
+    height: 2.9rem;
+    font-size: 1rem;
+    border-radius: 0.5rem;
+    padding: 0.3rem;
+    font-weight: bold;
+    background-image: linear-gradient(to right, #DA22FF 0%, #9733EE 51%, #DA22FF 100%);
+    color: aliceblue;
+    font-weight: 400;
+    float: right;
+    box-shadow: none;
+   margin-top: 1.5rem;
+}
+#msg{
+  
+    font-size: 3rem;
+    padding-top: 1.5rem;
+    color: orange;
+    text-align: center;
+    text-shadow: 0 0 40px 10px rgba(31, 208, 90, 0.7);
+}
+.msg-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.hide{
+    display: none;
+}
+.buttons{
+    display: flex;
+    justify-content: space-between;
+}
