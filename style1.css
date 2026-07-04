@@ -1,14 +1,22 @@
 *{
     margin: 0;
     padding: 0;
+    box-sizing: border-box; /* Mobile var layout crash hou naye mhanun layout border-box kela */
 }
 body{
     height: 100vh;
     width: 100vw;
     background-image: linear-gradient(to right, #868f96 0%, #596164 100%);
-   display: flex;
+    display: flex;
     justify-content: center;
     align-items: center;
+    overflow: hidden; /* Mobile var scroll bar yeu naye mhanun */
+}
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
 }
 .container{
     height: 27rem;
@@ -16,7 +24,6 @@ body{
     display: flex;
     justify-content: center;
     align-items: center;
-    
 }
 .game{
     height: 25rem;
@@ -25,12 +32,11 @@ body{
     flex-wrap: wrap;
     justify-content: center;
     align-items: center;
-    
 }
-button{
+.box {
     width: 7rem;
     height: 7rem;
-   background-color: azure;
+    background-color: azure;
     margin: 0.5rem;
     border-radius: 1.5rem;
     font-size: 3rem;
@@ -42,20 +48,18 @@ h2{
     color: yellow;
     font-weight: bold;
     font-size: 4rem;
-   
+    margin-bottom: 1rem; /* Grid ani title madhe gap */
 }
 #reset-btn{
     width: 4.9rem;
     height: 2.9rem;
-    font-weight: bold;
     font-size: 1rem;
     border-radius: 0.5rem;
     padding: 0.3rem;
-   background-image: linear-gradient(to right, #DA22FF 0%, #9733EE 51%, #DA22FF 100%);
+    background-image: linear-gradient(to right, #DA22FF 0%, #9733EE 51%, #DA22FF 100%);
     color: aliceblue;
     font-weight: 400;
     box-shadow: none;
-    margin-top: 1.5rem;
 }
 #new-btn{
     width: 6.9rem;
@@ -63,31 +67,38 @@ h2{
     font-size: 1rem;
     border-radius: 0.5rem;
     padding: 0.3rem;
-    font-weight: bold;
     background-image: linear-gradient(to right, #DA22FF 0%, #9733EE 51%, #DA22FF 100%);
     color: aliceblue;
     font-weight: 400;
-    float: right;
     box-shadow: none;
-   margin-top: 1.5rem;
 }
-#msg{
-  
-    font-size: 3rem;
-    padding-top: 1.5rem;
-    color: orange;
-    text-align: center;
-    text-shadow: 0 0 40px 10px rgba(31, 208, 90, 0.7);
+
+/* --- MOBILE ALIGNMENT FIX --- */
+
+.buttons{
+    display: flex;
+    justify-content: space-between;
+    width: 25rem; 
+    margin-top: 1rem; /* Buttons grid chya thode khali steady rahtil */
+    order: 3; /* CSS ordering mule buttons chi jagah confirm rahel */
 }
+
 .msg-container{
     display: flex;
     justify-content: center;
     align-items: center;
+    width: 100%;
+    margin-top: 1rem;
+    order: 2; /* Message grid chya khali yeil pan layout absolute nasल्यामुळे cut nahi honar */
 }
+
+#msg{
+    font-size: 2.2rem; /* Mobile screen sathi perfect size */
+    color: orange;
+    text-align: center;
+    text-shadow: 0 0 40px rgba(31, 208, 90, 0.7);
+}
+
 .hide{
-    display: none;
-}
-.buttons{
-    display: flex;
-    justify-content: space-between;
+    display: none; /* Tuza logic asach work karel */
 }
